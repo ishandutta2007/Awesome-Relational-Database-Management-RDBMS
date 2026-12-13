@@ -85,7 +85,7 @@ The global RDBMS market is estimated at **$80–100B annually** (2024–2026), g
 
 ## Open-Source GitHub Projects 🌟
 
-| Project | ⭐ Stars | License | Description |
+| Project | ⭐ GitHub_Stars | License | Description |
 |---------|---------|---------|-------------|
 | **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** ⚡ | [![ClickHouse Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers) | Apache 2.0 | Real-time analytics database management system; column-oriented, vectorized execution, SQL-compatible. Not a traditional OLTP RDBMS but widely used for analytical workloads alongside relational systems. |
 | **[DuckDB](https://github.com/duckdb/duckdb)** 🦆 | [![DuckDB Stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers) | MIT | Embedded analytical RDBMS optimized for OLAP workloads; "SQLite for analytics." In-process, zero-config, blazing fast on Parquet/CSV/JSON. |
